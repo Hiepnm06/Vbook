@@ -2,8 +2,8 @@
   "metadata": {
     "name": "Dâm cô nương",
     "author": "Zela",
-    "version": 6,
-    "source": "https://damconuong.(shop|mom|ceo|lol|net|com|mobi)",
+    "version": 7,
+    "source": "https://damconuong.(shop|mom|ceo|lol|net|com|mobi|win)",
     "regexp": "(www.)?damconuong.*?/truyen/[0-9a-z%-]+/?$",
     "description": "Đọc truyện trên trang Truyện Dâm cô nương",
     "locale": "vi_VN",
