@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "name": "metruyenhd",
+    "author": "Zela",
+    "version": 1,
+    "source": "https://metruyenhd.net",
+    "regexp": "https?://(?:www\\.)?metruyenhd\\.net/truyen/[a-zA-Z0-9-]+/?$",
+    "description": "Đọc truyện chữ trên Mê Truyện HD",
+    "locale": "vi_VN",
+    "language": "javascript",
+    "type": "novel"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "detail": "detail.js",
+    "search": "search.js",
+    "page": "page.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  }
+}
