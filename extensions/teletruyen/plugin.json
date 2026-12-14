@@ -1,0 +1,23 @@
+{
+  "metadata": {
+    "name": "teletruyen",
+    "author": "Zela",
+    "version": 1,
+    "source": "https://teletruyen.com",
+    "regexp": "^https?:\\/\\/(?:www\\.)?teletruyen\\.com\\/[^\\/?#]+\\/?$",
+    "description": "Truyen tranh tu TeleTruyen",
+    "locale": "vi_VN",
+    "language": "javascript",
+    "type": "comic",
+    "tag": "18+"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "detail": "detail.js",
+    "search": "search.js",
+    "page": "page.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  }
+}

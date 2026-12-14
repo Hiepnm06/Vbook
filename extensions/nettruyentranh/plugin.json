@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "name": "nettruyentranh",
+    "author": "Zela",
+    "version": 1,
+    "source": "https://nettruyentranh.com",
+    "regexp": "https?:\\/\\/(?:www\\.)?nettruyentranh\\.com\\/truyen\\/[^/?#]+\\/?$",
+    "description": "Đọc truyện tranh tại NetTruyen & TruyenQQ.",
+    "locale": "vi_VN",
+    "language": "javascript",
+    "type": "comic"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "detail": "detail.js",
+    "search": "search.js",
+    "page": "page.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  }
+}
