@@ -1,3 +1,5 @@
+load("config.js");
+
 function execute() {
     var res = fetch(BASE_URL);
     if (!res.ok) return Response.error("Cannot load genres: " + res.status);

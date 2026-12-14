@@ -107,3 +107,17 @@ Fix: Read the `option` values directly, use `data-url-page1` for chapter 1, and 
 **Problem:** A multi-word search query passed to the VBook debug tool can be interpreted as multiple positional arguments. With `execute(key, page)`, a test input such as `trong sinh` can become `key="trong"` and `page="sinh"`, leading to a misleading URL or 404 that does not reproduce normal UI search behavior.
 
 **Solution:** For VBook debug, use a single-token keyword to verify the search parser/request path, and treat whitespace-split debug input as a harness limitation unless the app reproduces it. Confirm the full phrase through the app UI or another test path that passes the query as one string.
+
+---
+
+## Load Shared Config In Every Script
+
+**Problem:** A script may pass validation but throw `ReferenceError: BASE_URL is not defined` at runtime when VBook executes scripts in isolated contexts.
+
+**Signal:** `src/config.js` defines `BASE_URL`, but a script that references it fails in `test_all` or device debug.
+
+**Solution:** Add `load("config.js");` at the top of every script that reads shared config values; do not assume loading it in another script makes globals available.
+
+---
+
+## TeleTruyen Pagination Uses the “Sau” Link\n\n**Problem:** `gen.js` relied on `.pager li.next a[href]` to detect the next page, but TeleTruyen's visible pagination exposes a `Sau →` link whose URL includes the actual `?page=N` value. If its class structure differs, the extension may stop after the first page.\n\n**Signal:** The listing page shows “Trang 1/79” and “Sau →”; opening that link goes to `?page=2`.\n\n**Solution:** Scan `a[href]` for a label beginning with `Sau` (or `Next`) and return the page number parsed from its `href`; increment the current page only when that link has no page query. Verify with VBook `debug` when device access is available.

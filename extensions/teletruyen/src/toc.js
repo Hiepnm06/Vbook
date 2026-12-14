@@ -1,3 +1,5 @@
+load("config.js");
+
 function absoluteUrl(url) {
     url = (url || "") + "";
     if (!url) return "";

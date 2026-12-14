@@ -1,3 +1,5 @@
+load("config.js");
+
 function absoluteUrl(url) {
     url = (url || "") + "";
     if (!url) return "";
@@ -46,7 +48,14 @@ function execute(url, page) {
         });
     });
 
-    var nextEl = doc.select(".pager li.next a[href]").first();
-    var nextPage = nextEl ? String(parseInt(page, 10) + 1) : null;
+    var nextPage = null;
+    doc.select("a[href]").forEach(function (el) {
+        var label = ((el.text() || "") + "").trim().toLowerCase();
+        if (label.indexOf("sau") !== 0 && label.indexOf("next") !== 0) return;
+
+        var href = (el.attr("href") || "") + "";
+        var pageMatch = href.match(/[?&]page=(\d+)/);
+        nextPage = pageMatch ? String(pageMatch[1]) : String(parseInt(page, 10) + 1);
+    });
     return Response.success(data, nextPage);
 }
