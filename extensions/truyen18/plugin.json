@@ -1,0 +1,23 @@
+{
+  "metadata": {
+    "name": "truyen18",
+    "author": "TODO_AUTHOR",
+    "version": 1,
+    "source": "https://truyen18.co",
+    "regexp": "https?:\\\\/\\\\/(?:www\\\\.)?truyen18\\\\.co\\\\/",
+    "description": "truyen18 extension for VBook",
+    "locale": "vi_VN",
+    "language": "javascript",
+    "type": "comic",
+    "tag": "18+"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "detail": "detail.js",
+    "search": "search.js",
+    "page": "page.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  }
+}

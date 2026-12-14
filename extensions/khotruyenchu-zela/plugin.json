@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "name": "Kho Truyện Chữ",
+    "author": "Zela",
+    "version": 4,
+    "source": "https://khotruyenchu.me",
+    "regexp": "khotruyenchu\\.(sbs|click|me)/truyen/.*",
+    "description": "Đọc truyện trên khotruyenchu.me",
+    "locale": "vi_VN",
+    "language": "javascript",
+    "type": "novel"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "page": "page.js",
+    "detail": "detail.js",
+    "search": "search.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  }
+}

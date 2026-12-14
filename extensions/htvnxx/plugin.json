@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "name": "HentaiVN-XX",
+    "author": "Zela",
+    "version": 2,
+    "source": "https://www.hentaivnxx.com",
+    "regexp": "(www.)?hentaivnxx.*?/truyen-hentai/[0-9a-z%-]+/?$",
+    "description": "Đọc truyện trên trang Truyện Hentaivnxx.com",
+    "locale": "vi_VN",
+    "language": "javascript",
+    "type": "comic",
+    "tag": "nsfw"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "detail": "detail.js",
+    "search": "search.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  }
+}

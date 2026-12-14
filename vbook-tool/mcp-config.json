@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "vbook": {
+      "command": "node",
+      "args": ["C:\\Ttap\\database\\ext-vbook\\vbook-tool\\vbook-mcp-server.js"],
+      "env": {}
+    }
+  }
+}
