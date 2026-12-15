@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Kho Truyện Chữ",
     "author": "Zela",
-    "version": 5,
+    "version": 6,
     "source": "https://khotruyenchu.fun/",
     "regexp": "khotruyenchu\\\\.fun/truyen/.*",
     "description": "Đọc truyện trên khotruyenchu.fun",

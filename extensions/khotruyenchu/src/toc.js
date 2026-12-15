@@ -5,7 +5,7 @@ function execute(url) {
     if (!response.ok) return Response.error("HTTP " + response.status);
 
     var doc = response.html();
-    var items = doc.select("a[href*='/chuong-']");
+    var items = doc.select(".chapter-list a[href*='/chuong-']");
     var chapters = [];
     var seen = {};
 

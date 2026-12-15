@@ -131,3 +131,13 @@ Fix: Read the `option` values directly, use `data-url-page1` for chapter 1, and 
 **Signal:** The page heading is “Kết quả tìm kiếm cho: …” and the archive contains links to `/truyen/…`; the detail heuristic returns one item whose name is the search heading.
 
 **Fix:** Parse search results from inspected book links such as `a[href*='/truyen/']`, deduplicate by href, and do not classify a page as a detail page only because it has `h1` and `.entry-content`.
+
+---
+
+## Match Cover Images To Book Links By Href
+
+**Problem:** A listing can put the title in an `h3` link and the cover in a separate image link, so parsing title anchors alone returns books with empty covers.
+
+**Signal:** VBook inspect shows title anchors under `h3` and separate `a[href*='/truyen/'] img` matches; the title link itself has no nested image.
+
+**Fix:** Build a cover map from inspected image-containing book anchors, keyed by their `href`, then attach the matching cover to title results with the same `href`. Read `data-src` or `data-lazy-src` before `src` for lazy-loaded images.
