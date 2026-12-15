@@ -2,10 +2,10 @@
   "metadata": {
     "name": "Kho Truyện Chữ Zela",
     "author": "Zela",
-    "version": 3,
-    "source": "https://khotruyenchu.space/",
-    "regexp": "khotruyenchu\\.(sbs|click|online|space)/truyen/.*",
-    "description": "Đọc truyện trên khotruyenchu.space",
+    "version": 4,
+    "source": "https://khotruyenchu.fun/",
+    "regexp": "khotruyenchu\\\\.(sbs|click|online|space|fun)/truyen/.*",
+    "description": "Đọc truyện trên khotruyenchu.fun",
     "locale": "vi_VN",
     "language": "javascript",
     "type": "novel"

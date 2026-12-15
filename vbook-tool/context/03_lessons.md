@@ -121,3 +121,13 @@ Fix: Read the `option` values directly, use `data-url-page1` for chapter 1, and 
 ---
 
 ## TeleTruyen Pagination Uses the “Sau” Link\n\n**Problem:** `gen.js` relied on `.pager li.next a[href]` to detect the next page, but TeleTruyen's visible pagination exposes a `Sau →` link whose URL includes the actual `?page=N` value. If its class structure differs, the extension may stop after the first page.\n\n**Signal:** The listing page shows “Trang 1/79” and “Sau →”; opening that link goes to `?page=2`.\n\n**Solution:** Scan `a[href]` for a label beginning with `Sau` (or `Next`) and return the page number parsed from its `href`; increment the current page only when that link has no page query. Verify with VBook `debug` when device access is available.
+
+---
+
+## WordPress Search Archives Must Not Be Treated As Detail Pages
+
+**Problem:** Search result archives may have an `h1` and `.entry-content`, so a heuristic that treats those two elements as a detail page returns the search heading as a fake book.
+
+**Signal:** The page heading is “Kết quả tìm kiếm cho: …” and the archive contains links to `/truyen/…`; the detail heuristic returns one item whose name is the search heading.
+
+**Fix:** Parse search results from inspected book links such as `a[href*='/truyen/']`, deduplicate by href, and do not classify a page as a detail page only because it has `h1` and `.entry-content`.

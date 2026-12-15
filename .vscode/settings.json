@@ -7,5 +7,12 @@
       "path": "/usr/bin/bash",
       "args": ["-l"]
     }
-  }
+  },
+  "terminal.integrated.profiles.windows": {
+    "PowerShell 7": {
+      "path": "C:\\Users\\minhh\\AppData\\Local\\Microsoft\\WindowsApps\\pwsh.exe",
+      "args": []
+    }
+  },
+  "terminal.integrated.defaultProfile.windows": "PowerShell 7"
 }
