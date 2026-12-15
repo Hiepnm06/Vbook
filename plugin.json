@@ -67,33 +67,11 @@
         {
             "name": "Kho Truyện Chữ",
             "author": "Zela",
-            "path": "https://raw.githubusercontent.com/Hiepnm06/Vbook/main/extensions/khotruyenchu-datb/plugin.zip",
-            "version": 1,
-            "source": "https://khotruyenchu.space/",
-            "icon": "https://raw.githubusercontent.com/Hiepnm06/Vbook/main/extensions/khotruyenchu-datb/icon.png",
-            "description": "Đọc truyện trên khotruyenchu.space",
-            "type": "novel",
-            "locale": "vi_VN"
-        },
-        {
-            "name": "Kho Truyện Chữ Zela",
-            "author": "Zela",
-            "path": "https://raw.githubusercontent.com/Hiepnm06/Vbook/main/extensions/khotruyenchu-space/plugin.zip",
-            "version": 4,
+            "path": "https://raw.githubusercontent.com/Hiepnm06/Vbook/main/extensions/khotruyenchu/plugin.zip",
+            "version": 5,
             "source": "https://khotruyenchu.fun/",
-            "icon": "https://raw.githubusercontent.com/Hiepnm06/Vbook/main/extensions/khotruyenchu-space/icon.png",
+            "icon": "https://raw.githubusercontent.com/Hiepnm06/Vbook/main/extensions/khotruyenchu/icon.png",
             "description": "Đọc truyện trên khotruyenchu.fun",
-            "type": "novel",
-            "locale": "vi_VN"
-        },
-        {
-            "name": "Kho Truyện Chữ",
-            "author": "Zela",
-            "path": "https://raw.githubusercontent.com/Hiepnm06/Vbook/main/extensions/khotruyenchu-zela/plugin.zip",
-            "version": 4,
-            "source": "https://khotruyenchu.me",
-            "icon": "https://raw.githubusercontent.com/Hiepnm06/Vbook/main/extensions/khotruyenchu-zela/icon.png",
-            "description": "Đọc truyện trên khotruyenchu.me",
             "type": "novel",
             "locale": "vi_VN"
         },
