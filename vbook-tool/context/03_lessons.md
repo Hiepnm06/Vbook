@@ -141,3 +141,13 @@ Fix: Read the `option` values directly, use `data-url-page1` for chapter 1, and 
 **Signal:** VBook inspect shows title anchors under `h3` and separate `a[href*='/truyen/'] img` matches; the title link itself has no nested image.
 
 **Fix:** Build a cover map from inspected image-containing book anchors, keyed by their `href`, then attach the matching cover to title results with the same `href`. Read `data-src` or `data-lazy-src` before `src` for lazy-loaded images.
+
+---
+
+## MissAV HLS Streams Require VBook Browser
+
+**Problem:** A static fetch of a MissAV video page exposes a `video.player` element but no media `src`; `chap.js` cannot get the playable HLS URL from the initial HTML.
+
+**Signal:** VBook inspect finds `video` but `video source` is empty. On a real detail page, the page script initializes the player and sets `window.hls.url`; VBook Browser can read that value after navigation.
+
+**Solution:** In `track.js`, open the supplied video page with `Engine.newBrowser()`, set a VBook user agent, launch the page, then read `window.hls.url` with `callJs`. The returned Java/HTML value can be converted with `Html.parse(String(raw)).select("body").text() + ""`. Return the resulting `.m3u8` URL as a native stream with the page URL as Referer, and always close the browser in `finally`. Verify the result with VBook `debug` on a real detail URL.

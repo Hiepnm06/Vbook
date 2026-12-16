@@ -87,6 +87,18 @@
             "locale": "vi_VN"
         },
         {
+            "name": "missav",
+            "author": "Zela",
+            "path": "https://raw.githubusercontent.com/Hiepnm06/Vbook/main/extensions/missav/plugin.zip",
+            "version": 1,
+            "source": "https://missav.media/vi",
+            "icon": "https://raw.githubusercontent.com/Hiepnm06/Vbook/main/extensions/missav/icon.png",
+            "description": "Xem video trên MissAV bằng VBook.",
+            "type": "video",
+            "locale": "vi_VN",
+            "tag": "18+"
+        },
+        {
             "name": "Misskon",
             "author": "Zela",
             "path": "https://raw.githubusercontent.com/Hiepnm06/Vbook/main/extensions/Misskon/plugin.zip",
